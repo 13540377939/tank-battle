@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>坦克大战 · Tank Battle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <h1 id="title">🛡️ 坦克大战 <span>TANK BATTLE</span></h1>
+
+  <div id="stage">
+    <div class="board">
+      <canvas id="game" width="520" height="520"></canvas>
+      <div id="overlay">
+        <div class="overlay-box">
+          <h2 id="overlay-title">坦克大战</h2>
+          <p id="overlay-sub">按 Enter 开始游戏</p>
+        </div>
+      </div>
+    </div>
+
+    <aside id="panel">
+      <div class="stat"><span class="label">分数</span><span id="score" class="value">0</span></div>
+      <div class="stat"><span class="label">关卡</span><span id="level" class="value">1</span></div>
+      <div class="stat"><span class="label">生命</span><span id="lives" class="value">3</span></div>
+      <div class="stat"><span class="label">火力</span><span id="weapon" class="value">★</span></div>
+      <div class="stat"><span class="label">敌军</span><span id="enemies" class="value">0</span></div>
+
+      <div class="keys">
+        <h2>操作</h2>
+        <p>移动 <b>WASD / 方向键</b></p>
+        <p>射击 <b>空格 / J</b></p>
+        <p>暂停 <b>P / Esc</b></p>
+        <p>开始 <b>Enter</b></p>
+      </div>
+    </aside>
+  </div>
+
+  <div id="controls">
+    <div id="dpad">
+      <button class="dir" data-dir="0">▲</button>
+      <button class="dir" data-dir="3">◀</button>
+      <button class="dir" data-dir="1">▶</button>
+      <button class="dir" data-dir="2">▼</button>
+    </div>
+    <button id="fire-btn">🔥</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
